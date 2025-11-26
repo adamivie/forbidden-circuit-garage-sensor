@@ -39,8 +39,8 @@ The XY-MOS module safely switches the garage door opener's 12V signal using the 
 ## 🏠 LiftMaster LW3000EV Opener Terminals
 
 ### Safety Sensor Terminals (on opener logic board):
-- **White wires (×2)**: +12V power to sensors
-- **Black wires (×2)**: Ground/signal return from sensors
+- **White wires**: +12V power to sensors
+- **Black wires**: Ground/signal return from sensors
 
 One white/black pair goes to the transmitter (sender), the other pair goes to the receiver.
 
