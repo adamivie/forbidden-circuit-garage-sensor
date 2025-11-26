@@ -118,11 +118,11 @@ One white/black pair goes to the transmitter (sender), the other pair goes to th
 
 1. Locate WHITE and BLACK sensor terminals on opener logic board
 2. Connect **WHITE terminal** to **MOSFET VIN (+)**
-3. Connect **BLACK terminal** to **MOSFET VIN (-)**
-4. Connect **MOSFET OUT (+)** back to **WHITE terminal** (loop)
-5. Connect **MOSFET OUT (-)** back to **BLACK terminal** (loop)
+3. Connect **GREY terminal** to **MOSFET VIN (-)**
+4. Connect **MOSFET OUT (+)** back to **MOSFET OUT (-)** (loop)
+5. Connect **MOSFET OUT (-)** back to **MOSFET OUT (+)** (loop)
 
-Result: MOSFET sits "in-line" with the sensor circuit
+Result: MOSFET sits "in-line" with the circuit
 
 ### Step 3: Connect Arduino to MOSFET
 1. Connect **Arduino Pin 3** to **MOSFET SIG**
